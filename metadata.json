@@ -1,0 +1,5 @@
+{
+  "name": "PEA Plug-In",
+  "description": "A comprehensive electricity user problem management system for Provincial Electricity Authority (PEA) featuring user search, issue tracking, and AI-assisted analysis.",
+  "requestFramePermissions": []
+}
